@@ -7,7 +7,8 @@ You can run your own chef server, or use the hosted chef server from opscode by 
 ## Step 2. Create a chef repo
 
 If you are using the hosted version of chef, you can download it directly from the management console.
-Read more about it [here](https://docs.chef.io/chef_repo.html).
+Read more about it [here](https://docs.chef.io/chef_repo.html). Go to the chef repo directory before
+continuing with the rest of the steps.
 
 ## Step 3. Create a role
 
