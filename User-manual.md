@@ -52,7 +52,7 @@ Create a file named `secrets.json` with the following content:
 Now use this json file to create a vault item in chef server:
 
 ```
-$ knife vault create -A <chef server username> acme_chatops_vault secrets -J secrets.json
+$ knife vault create -M client -A <chef server username> acme_chatops_vault secrets -J secrets.json
 ```
 
 ## Step 5. Upload chatops_deployer cookbook
